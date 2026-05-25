@@ -1,0 +1,190 @@
+{
+  "config": {
+    "whatsapp": "56927155524",
+    "instagram": "CVZ.HogarDulceHogar",
+    "brand": "CVZ",
+    "slogan": "Hogar Dulce Hogar"
+  },
+  "categories": [
+    {
+      "id": "01",
+      "name": "Platos",
+      "description": "Platos decorativos artesanales elaborados con técnica decoupage, ideales para decorar cualquier rincón de tu hogar.",
+      "image": "images/Plato_pequeño.png",
+      "subcategories": [
+        {
+          "id": "0101",
+          "name": "Cuadrado",
+          "description": "Platos cuadrados decorados a mano con diseños únicos y coloridos.",
+          "image": "images/Plato_pequeño.png",
+          "subsubcategories": [
+            {
+              "id": "010101",
+              "name": "Pequeño",
+              "price": 5000,
+              "description": "Plato cuadrado pequeño",
+              "products": [
+                {
+                  "id": "010101_001",
+                  "name": "Plato Cuadrado Pequeño — Pájaro y Magnolia",
+                  "price": 5000,
+                  "image": "images/Plato_pequeño.png",
+                  "description": "Delicado plato decorativo con diseño de pájaro entre flores de magnolia. Elaborado a mano con técnica decoupage, ideal para repisas, mesas o como regalo especial."
+                }
+              ]
+            },
+            {
+              "id": "010102",
+              "name": "Mediano",
+              "price": 13000,
+              "description": "Plato cuadrado mediano",
+              "products": [
+                {
+                  "id": "010102_001",
+                  "name": "Plato Cuadrado Mediano — Limones",
+                  "price": 13000,
+                  "image": "images/plato_mediano_limon.png",
+                  "description": "Alegre plato decorativo con motivo de limones frescos y hojas verdes. Perfecto para ambientes luminosos y cocinas con estilo."
+                },
+                {
+                  "id": "010102_002",
+                  "name": "Plato Cuadrado Mediano — Flores Blancas",
+                  "price": 13000,
+                  "image": "images/plato_grande_figuras.png",
+                  "description": "Elegante plato decorativo con diseño floral en tonos blancos. Sofisticado y atemporal, ideal para cualquier estilo de decoración."
+                }
+              ]
+            },
+            {
+              "id": "010103",
+              "name": "Grande",
+              "price": 17000,
+              "description": "Plato cuadrado grande",
+              "products": [
+                {
+                  "id": "010103_001",
+                  "name": "Plato Cuadrado Grande — Azul Geométrico",
+                  "price": 17000,
+                  "image": "images/plato_grande_figruas.png",
+                  "description": "Impactante plato decorativo con patrón geométrico en tonos azules. Su gran formato lo convierte en pieza central de cualquier espacio."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0102",
+          "name": "Redondo",
+          "description": "Platos redondos decorados a mano, clásicos y elegantes.",
+          "image": null,
+          "subsubcategories": [
+            {
+              "id": "010201",
+              "name": "Pequeño",
+              "price": 5000,
+              "description": "Plato redondo pequeño",
+              "products": []
+            },
+            {
+              "id": "010202",
+              "name": "Mediano",
+              "price": 13000,
+              "description": "Plato redondo mediano",
+              "products": []
+            },
+            {
+              "id": "010203",
+              "name": "Grande",
+              "price": 17000,
+              "description": "Plato redondo grande",
+              "products": []
+            }
+          ]
+        },
+        {
+          "id": "0103",
+          "name": "Rectangular",
+          "description": "Platos rectangulares decorados a mano, perfectos para composiciones decorativas.",
+          "image": null,
+          "subsubcategories": [
+            {
+              "id": "010301",
+              "name": "Pequeño",
+              "price": 5000,
+              "description": "Plato rectangular pequeño",
+              "products": []
+            },
+            {
+              "id": "010302",
+              "name": "Mediano",
+              "price": 13000,
+              "description": "Plato rectangular mediano",
+              "products": []
+            },
+            {
+              "id": "010303",
+              "name": "Grande",
+              "price": 17000,
+              "description": "Plato rectangular grande",
+              "products": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Pared",
+      "description": "Piezas decorativas artesanales para dar vida a tus paredes con el arte del decoupage.",
+      "image": null,
+      "subcategories": [
+        {
+          "id": "0201",
+          "name": "Platos Redondos",
+          "description": "Platos redondos decorativos para colgar en pared, cada uno una obra única.",
+          "image": null,
+          "subsubcategories": [
+            {
+              "id": "020101",
+              "name": "Pequeño",
+              "price": 7000,
+              "description": "Plato redondo pequeño para pared",
+              "products": []
+            }
+          ]
+        },
+        {
+          "id": "0202",
+          "name": "Platos Cuadrados",
+          "description": "Platos cuadrados decorativos para colgar en pared, ideales en composiciones múltiples.",
+          "image": null,
+          "subsubcategories": [
+            {
+              "id": "020102",
+              "name": "Pequeño",
+              "price": 7000,
+              "description": "Plato cuadrado pequeño para pared",
+              "products": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Posa Vasos",
+      "description": "Posa vasos artesanales decorados con técnica decoupage. Funcionales y decorativos a la vez.",
+      "image": "images/Posa_vasos_vango.png",
+      "subcategories": null,
+      "products": [
+        {
+          "id": "03_001",
+          "name": "Posa Vasos — Van Gogh",
+          "price": 5000,
+          "image": "images/Posa_vasos_vango.png",
+          "description": "Hermoso posa vasos decorado con diseño inspirado en la obra de Van Gogh. Una pieza de arte funcional que protege tus muebles con estilo único."
+        }
+      ]
+    }
+  ]
+}

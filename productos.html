@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos — CVZ Hogar Dulce Hogar</title>
+  <meta name="description" content="Explora nuestra colección de decoración artesanal: platos, posa vasos y decoración de pared elaborados con técnica decoupage.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ─── Header ─── -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="header-logo">
+          <img src="images/WhatsApp_Image_2026-05-25_at_13_04_48-removebg-preview.png"
+               alt="CVZ"
+               onerror="this.style.display='none'">
+          <div class="brand-text">
+            <span class="brand-name">CVZ</span>
+            <span class="brand-slogan">Hogar Dulce Hogar</span>
+          </div>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Inicio</a>
+          <a href="productos.html" class="active">Productos</a>
+          <a href="index.html#quienes-somos">Nosotros</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── Breadcrumb ─── -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumb" id="breadcrumb" aria-label="Navegación">
+        <!-- Renderizado por productos.js -->
+      </nav>
+    </div>
+  </div>
+
+  <!-- ─── Catalog ─── -->
+  <main>
+    <div class="container">
+      <div class="catalog-header" id="catalog-header">
+        <!-- Renderizado por productos.js -->
+      </div>
+      <div class="catalog-content" id="catalog-content">
+        <div class="loading-state">Cargando productos...</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="site-footer">
+    <div class="container">
+      <img class="footer-logo"
+           src="images/WhatsApp_Image_2026-05-25_at_13_04_48-removebg-preview.png"
+           alt="CVZ"
+           onerror="this.style.display='none'; document.getElementById('footer-logo-ph').style.display='block'">
+      <div id="footer-logo-ph" class="footer-logo-placeholder" style="display:none">CVZ</div>
+      <p>© 2026 CVZ — Hogar Dulce Hogar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+</body>
+</html>
